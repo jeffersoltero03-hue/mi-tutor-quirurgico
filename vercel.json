@@ -1,9 +1,1 @@
-{
-  "version": 2,
-  
 
-      "src": "api/**/*.js",
-      "use": "@vercel/node"
-    }
-  ]
-}
